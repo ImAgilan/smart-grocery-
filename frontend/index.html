@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M9 2L7 6H3L1 10h4l2 10h10l2-10h4l-2-4h-4l-2-4H9z"></path>
+                    </svg>
+                    <h1>Smart Grocery Assistant</h1>
+                </div>
+                <p class="subtitle">Your intelligent shopping companion with live suggestions</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Add Items Section with Autocomplete -->
+        <section class="card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="16"></line>
+                    <line x1="8" y1="12" x2="16" y2="12"></line>
+                </svg>
+                Add Items to Cart
+            </h2>
+            <div class="input-group">
+                <div class="autocomplete-wrapper">
+                    <input 
+                        type="text" 
+                        id="itemInput" 
+                        placeholder="Start typing (e.g., whole milk, yogurt, tropical fruit...)" 
+                        autocomplete="off"
+                    />
+                    <div id="autocompleteList" class="autocomplete-items"></div>
+                </div>
+                <button type="button" id="addBtn" onclick="addItem()">Add</button>
+            </div>
+            <div class="input-hint">
+                💡 Tip: Start typing to see available items from the database
+            </div>
+        </section>
+
+        <!-- Current Cart -->
+        <section class="card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                    <circle cx="9" cy="21" r="1"></circle>
+                    <circle cx="20" cy="21" r="1"></circle>
+                    <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                </svg>
+                Your Cart (<span id="cartCount">0</span> items)
+            </h2>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-message">Your cart is empty. Add some items to get started!</p>
+            </div>
+        </section>
+
+        <!-- Recommendations Grid -->
+        <div class="recommendations-grid">
+            <!-- Recommended Missing Items -->
+            <section class="card">
+                <h2 class="purple">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                    </svg>
+                    Recommended Items
+                    <span id="recCount" class="badge">0</span>
+                </h2>
+                <div id="recommendations" class="recommendation-list">
+                    <p class="empty-message">Add items to see recommendations</p>
+                </div>
+            </section>
+
+            <!-- Healthy Alternatives -->
+            <section class="card">
+                <h2 class="green">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                    </svg>
+                    Healthier Options
+                    <span id="altCount" class="badge">0</span>
+                </h2>
+                <div id="alternatives" class="alternatives-list">
+                    <p class="empty-message">No healthier alternatives found</p>
+                </div>
+            </section>
+
+            <!-- Expiry Reminders -->
+            <section class="card">
+                <h2 class="orange">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="8" x2="12" y2="12"></line>
+                        <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                    </svg>
+                    Expiry Reminders
+                    <span id="expCount" class="badge">0</span>
+                </h2>
+                <div id="expiry" class="expiry-list">
+                    <p class="empty-message">No items expiring soon</p>
+                </div>
+            </section>
+        </div>
+
+        <!-- Live Update Indicator -->
+        <div id="liveIndicator" class="live-indicator">
+            <span class="pulse"></span>
+            <span class="text">Live recommendations enabled</span>
+        </div>
+
+        <!-- Info Section -->
+        <section class="info-box">
+            <h3>🚀 How it works:</h3>
+            <ul>
+                <li><strong>Live Autocomplete:</strong> Start typing to see available items from your grocery database</li>
+                <li><strong>Instant Recommendations:</strong> Add items and get suggestions automatically based on shopping patterns</li>
+                <li><strong>Smart Health Tips:</strong> Discover healthier alternatives to improve your diet</li>
+                <li><strong>Expiry Alerts:</strong> Stay informed about items that will expire soon</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Smart Grocery Assistant. Making grocery shopping smarter with AI-powered recommendations.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

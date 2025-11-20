@@ -1,0 +1,69 @@
+item,healthy_alternative
+white bread,brown bread
+rolls/buns,whole grain rolls/buns
+long life bakery product,whole grain long-life bread
+pastry,oatmeal or whole-grain pastry
+cake bar,protein/nut bar
+whole milk,low-fat milk
+butter,olive oil or avocado spread
+margarine,olive oil
+cream,low-fat cream
+cream cheese,low-fat cream cheese
+curd,low-fat yogurt
+curd cheese,low-fat cottage cheese
+soft cheese,low-fat cheese
+sliced cheese,low-fat cheese
+spread cheese,low-fat cheese
+butter milk,low-fat buttermilk
+whipped/sour cream,low-fat yogurt
+ice cream,frozen yogurt or sorbet
+chocolate,dark chocolate
+cooking chocolate,dark chocolate
+chocolate marshmallow,dark chocolate or nut bar
+specialty chocolate,dark chocolate
+pudding powder,low-sugar pudding
+candy,nuts or dried fruits
+tidbits,nuts or seeds
+salty snack,unsalted nuts
+sweet spreads,natural nut butter
+jam,sugar-free jam
+popcorn,air-popped popcorn
+soda,sparkling water
+fruit/vegetable juice,fresh juice with no added sugar
+coffee,black coffee or low-fat milk
+instant coffee,black coffee
+tea,unsweetened tea
+alcoholic beverages,"{'whisky': 'low-calorie drinks or mocktails', 'brandy': 'low-calorie drinks or mocktails', 'liqueur': 'low-calorie drinks or mocktails', 'rum': 'low-calorie drinks or mocktails', 'prosecco': 'dry sparkling wine'}"
+mayonnaise,low-fat mayonnaise or yogurt
+salad dressing,olive oil + vinegar
+ketchup,low-sugar ketchup
+syrup,maple syrup or honey
+sugar,jaggery or honey
+artif. sweetener,stevia or natural sweetener
+oil,olive oil or avocado oil
+meat spreads,lean meat spreads
+hamburger meat,lean beef or turkey
+sausage,low-fat or chicken sausage
+frankfurter,low-fat sausage
+liver loaf,lean meat loaf
+pork,lean pork
+beef,lean beef
+chicken,skinless chicken
+frozen chicken,skinless chicken
+fish,fresh fish
+frozen fish,fresh fish
+canned fish,canned fish in water
+UHT-milk,low-fat UHT milk
+condensed milk,low-fat condensed milk
+cocoa drinks,unsweetened cocoa or low-fat milk
+instant food products,homemade or low-sodium instant foods
+frozen meals,homemade frozen meals
+frozen potato products,baked potatoes or sweet potatoes
+frozen dessert,frozen yogurt or fruit sorbet
+baking powder,baking soda + cream of tartar
+chewing gum,sugar-free gum
+canned vegetables,fresh vegetables
+canned fruit,fresh fruit
+canned beer,light beer or skip
+bottled beer,light beer or skip
+misc. beverages,water or unsweetened beverages
